@@ -1,6 +1,8 @@
-# Dashboard Financiero React — Banco Caribe Digital
+﻿# Dashboard Financiero React — Banco Caribe Digital
 
 [![CI](https://github.com/codeuserbelike/dashboard-financiero-react/actions/workflows/ci.yml/badge.svg)](https://github.com/codeuserbelike/dashboard-financiero-react/actions/workflows/ci.yml)
+
+[![Live Demo](https://img.shields.io/badge/Demo_en_Vivo-GitHub_Pages-10b981?style=for-the-badge&logo=githubpages&logoColor=white)](https://codeuserbelike.github.io/dashboard-financiero-react/)
 
 Dashboard ejecutivo de analítica financiera, monitoreo de canales bancarios (SLA/latencia) y alertas de riesgo operativo construido con **React + TypeScript (modo estricto)**, **Tailwind CSS**, **Recharts** y **Vitest**.
 
@@ -117,3 +119,4 @@ dashboard-financiero-react/
 - **Integración con backend REST:** Reemplazar `src/data/financialData.ts` por llamadas a una API en **Spring Boot** o **FastAPI** usando `fetch` o **TanStack Query** (caché, reintentos y estados de carga/error).
 - **Exportación de reportes:** Agregar descarga de la tabla de canales y alertas en formato CSV/Excel.
 - **Autenticación y roles:** Incorporar control de acceso por perfil (Analista de Riesgo vs. Dirección de Canales) mediante JWT/OAuth2.
+
